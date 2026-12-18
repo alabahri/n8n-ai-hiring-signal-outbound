@@ -1,5 +1,6 @@
 # AI Hiring-Signal Outbound & HubSpot CRM Engine
 
+[![CI](https://github.com/alabahri/n8n-ai-hiring-signal-outbound/actions/workflows/ci.yml/badge.svg)](https://github.com/alabahri/n8n-ai-hiring-signal-outbound/actions/workflows/ci.yml)
 ![n8n](https://img.shields.io/badge/n8n-Production_Workflow-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Claude AI](https://img.shields.io/badge/Anthropic-Claude_Sonnet-8B5CF6?style=flat-square)
 ![HubSpot CRM](https://img.shields.io/badge/HubSpot-CRM_Sync-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
@@ -36,8 +37,6 @@ This workflow solves all three failure modes end-to-end.
 ---
 
 ## Visual Architecture
-
-![Workflow Architecture](docs/workflow-diagram.png)
 
 ### End-to-End Execution Flow
 
